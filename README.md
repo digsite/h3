@@ -14,34 +14,42 @@ Note that this project is NOT open source. You are not granted any rights to use
 Please use the dedicated bug tracker to report issues with the content in this repository: https://github.com/digsite/issues
 
 # Credits
-## Digsite Crew
+## Halo Studios
 * Ken
 * Kornman00
-* General_101
+
+## Digsite Crew
 * Num0005
-* Con
 * Zeddikins
+* Killzone64
+* Crisp
+* Pyrosocial
+* Generalkidd
+* Greenknight
+* Connordawn
+* Why
+* ChaosBxR
+* Skaboodlydoodle
+
+## Testers
+* Leo
+* Cryosphered
+* Omar
+
+## Legacy Digsite Crew
+* General_101
+* Con
 * Sean T 
 * Ludus
 * xScruffyDaSasquatchx
 * Neo Te Aika
-* Killzone64
-* Crisp
-* Pyro
 
-## Testers
-* Generalkidd
-* Leo
+## Legacy Testers
 * Xlr8
 * Alexis
-* Cryosphered
-* Omar
-* Connordawn
-* Why
 
 ## Honorable Mentions
 * Marcus Lehto
 * Christopher Barrett
-* Skaboodlydoodle
 
-If you're not on the list but you should be bug General_101 on Discord.
+If you're not on the list but you should be bug Generalkidd on Discord.
