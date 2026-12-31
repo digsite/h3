@@ -23,10 +23,10 @@ Please use the dedicated bug tracker to report issues with the content in this r
 * Zeddikins
 * Killzone64
 * Crisp
-* Pyrosocial
+* Krevil
 * Generalkidd
-* Greenknight
-* Connordawn
+* GreenKnight
+* Connor Dawn
 * Why
 * ChaosBxR
 * Skaboodlydoodle
